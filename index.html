@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Galuh Guytama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Bagian menu atas, dark mode, waktu dan tanggal -->
+     <div id="menu-atas">
+        <div class="marquee-box">
+            <span class="marquee-text">Terimakasih Telah Mengunjungi Website Profile Gue!</span>
+        </div>
+        <span id="waktu-tanggal"></span>
+        <button id="btn-dark-mode">Dark Mode🌙</button>
+     </div>
+    <!-- Halaman-Login -->
+     <div id="halaman-login">
+        <form id="form-login">
+            <h2>Login</h2>
+            <p class="subjudul">Silakan masuk untuk melihat profile gue!</p>
+            <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Masukan Username" required>
+            <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Masukan Password" required>
+            <button type="submit">Masuk</button>
+                <p id="pesan-error"></p>
+        </form>
+     </div>
+    <!-- Halaman-utama -->
+    <div id="halaman-utama" style="display: none;">
+        <div class="kartu-profil">
+            <div class="profil-header">
+                <div class="avatar">GG</div>
+                <div class="profil-info">
+                    <h1>Galuh Guytama</h1>
+                    <p class="profil-sub">Mahasiswa Teknik Informatika &bull; Universitas Pamulang (20 Tahun)</p>
+                </div>
+            </div>
+
+            <div class="bagian-profil">
+                <h2>About Me</h2>
+                <p class="salam">Hallo semuanya👋,</p>
+                <p class="deskripsi">
+                    Perkenalkan saya Galuh Guytama, mahasiswa Teknik Informatika Universitas Pamulang berusia 20 tahun.
+                    Senang belajar hal baru, berkarya, dan terus berkembang melalui pengalaman kerja maupun hobi.
+                </p>
+            </div>
+
+            <div class="bagian-profil">
+                <h2>Pengalaman Kerja</h2>
+                <div class="daftar-pengalaman">
+                    <div class="item-pengalaman">
+                        <h3>Pramubakti</h3>
+                        <p>Bank Mandiri KCP Jakarta Universitas Yarsi &bull; &plusmn;10 bulan</p>
+                    </div>
+                    <div class="item-pengalaman">
+                        <h3>Office Boy</h3>
+                        <p>PT Puriasri Bhaktikarya &bull; &plusmn;3 bulan</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bagian-profil">
+                <h2>Hobi</h2>
+                <div class="daftar-hobi">
+                    <span class="chip-hobi">Futsal</span>
+                    <span class="chip-hobi">Sepak Bola</span>
+                    <span class="chip-hobi">Berenang</span>
+                    <span class="chip-hobi">Memancing</span>
+                    <span class="chip-hobi">Melukis Realistis</span>
+                    <span class="chip-hobi">Mural</span>
+                    <span class="chip-hobi">Membuat Kerajinan</span>
+                    <span class="chip-hobi">Bermain Alat Musik</span>
+                    <span class="chip-hobi">Memasak</span>
+                    <span class="chip-hobi">PlayStation</span>
+                </div>
+            </div>
+
+            <div class="aksi-profil">
+                <button id="btn-logout" onclick="logout()">Keluar</button>
+            </div>
+        </div>
+    </div>
+<script src="javascript.js"></script>
+</body>
+</html>
